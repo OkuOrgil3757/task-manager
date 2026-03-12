@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .pytest_cache/
 tasks.json
+.DS_Store
+*.egg-info/
